@@ -1,6 +1,7 @@
 {
   "name": "Generative KI mit Python",
   "build": { "dockerfile": "Dockerfile" },
+  "features": { "ghcr.io/devcontainers/features/sshd:1": {} },
 
   "hostRequirements": { "cpus": 2, "memory": "8gb" },
 
