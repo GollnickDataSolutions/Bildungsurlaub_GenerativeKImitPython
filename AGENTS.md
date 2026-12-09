@@ -6,9 +6,10 @@
 uv sync --link-mode copy
 ```
 
-PyTorch auf Python 3.13 manuell installieren (keine vollen Wheels):
+PyTorch/transformers sind nicht in den Dependencies (nur für M03 und einige M07-Skripte nötig), bei Bedarf:
 ```bash
-pip install --pre torch --index-url https://download.pytorch.org/whl/nightly/cpu
+uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+uv pip install transformers sentence-transformers
 ```
 
 `.env` mit API-Keys (OpenAI, Anthropic, etc.) muss im Root liegen — wird via `python-dotenv` geladen.

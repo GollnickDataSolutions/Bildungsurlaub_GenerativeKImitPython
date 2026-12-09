@@ -55,16 +55,13 @@ pip install uv
 uv sync --link-mode copy
 ```
 
-## PyTorch special treatment
+## PyTorch (optional)
 
-PyTorch is not yet fully supported for Python 3.13.
-
-[PyTorch Issue #130249](https://github.com/pytorch/pytorch/issues/130249)
-
-Thus, we need to install it manually.
+PyTorch und transformers sind bewusst nicht in den Standard-Abhängigkeiten (große Downloads). Sie werden nur für `scripts/M03_PretrainedNetworks/` und einige Skripte in `scripts/M07_VectorDB_RAG/` (Embeddings, Tokenizer, GloVe) gebraucht. Bei Bedarf nachinstallieren (CPU-Version):
 
 ```bash
-pip3 install --pre torch --index-url https://download.pytorch.org/whl/nightly/cpu
+uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+uv pip install transformers sentence-transformers
 ```
 
 # Weitere Materialien
