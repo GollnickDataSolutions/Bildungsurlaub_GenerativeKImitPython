@@ -14,11 +14,7 @@
   "postCreateCommand": "uv sync --frozen",
 
   "secrets": {
-    "OPENAI_API_KEY": { "description": "OpenAI API-Key (für die meisten Skripte)" },
-    "OPENROUTER_API_KEY": { "description": "OpenRouter API-Key" },
-    "GROQ_API_KEY": { "description": "Groq API-Key" },
-    "ANTHROPIC_API_KEY": { "description": "Anthropic API-Key" },
-    "GEMINI_API_KEY": { "description": "Google Gemini API-Key" }
+    "OPENROUTER_API_KEY": { "description": "OpenRouter API-Key" }
   },
 
   "forwardPorts": [8501, 7860, 8000],
