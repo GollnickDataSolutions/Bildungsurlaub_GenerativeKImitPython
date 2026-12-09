@@ -9,6 +9,7 @@ GEMINI.md
 *.pkl
 *.bin
 *.json
+!.devcontainer/devcontainer.json
 *.pickle
 uv.lock
 our_scripts/

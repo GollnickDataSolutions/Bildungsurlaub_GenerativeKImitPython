@@ -1,5 +1,16 @@
 # Installation
 
+## In der Cloud: GitHub Codespaces (keine lokale Installation nötig)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/GollnickDataSolutions/Bildungsurlaub_GenerativeKImitPython)
+
+1. Auf den Button klicken (GitHub-Account nötig) → **Create codespace**.
+2. Beim ersten Start werden alle Pakete automatisch installiert (`uv sync`, dauert einige Minuten).
+3. API-Keys entweder als [Codespaces-Secrets](https://github.com/settings/codespaces) hinterlegen oder eine `.env`-Datei im Repo-Root anlegen.
+4. Skripte im Terminal starten, z. B. `uv run python scripts/M01_Einführung/70_structured_output.py`.
+
+Hinweise: Ollama (lokale Modelle) steht im Codespace nicht zur Verfügung. Codespaces nicht vergessen zu stoppen – das kostenlose Kontingent ist begrenzt.
+
 ## Environment
 
 ### Environment using `venv`
